@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Abel Manuel Luna Meza 👋
 
-<!--
-**lunam350/lunam350** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student at UVEG
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology and currently building my career in Software Development, QA Testing and Frontend Development.
+
+I'm continuously learning and building projects with:
+
+- Java
+- SQL
+- Selenium
+- HTML
+- CSS
+- JavaScript
+- C#
+
+## Current Focus
+
+- Software Development
+- Frontend Development
+- QA Testing
+- Databases
